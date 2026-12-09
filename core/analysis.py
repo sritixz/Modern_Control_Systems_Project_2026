@@ -103,9 +103,9 @@ def eigen_analysis(A):
 def design_lqr(A, B_ctrl, Q=None, R=None):
     """Solve continuous-time LQR for the 3-input control matrix B_ctrl (Pump1, Pump2, Heater)."""
     if Q is None:
-        Q = np.diag([400.0, 500.0, 2.0])
+        Q = np.diag([800.0, 1000.0, 15.0])
     if R is None:
-        R = np.diag([1.0, 1.0, 0.002])
+        R = np.diag([1.0, 1.0, 0.0005])
     P = solve_continuous_are(A, B_ctrl, Q, R)
     K = np.linalg.solve(R, B_ctrl.T @ P)
     cl_eigs = np.linalg.eigvals(A - B_ctrl @ K)
