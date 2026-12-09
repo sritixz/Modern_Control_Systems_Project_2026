@@ -22,10 +22,11 @@ The browser opens the Stage 11 app. The Stage 10 MAT file is bundled at `data/st
 
 ## App pages
 
-1. **System Overview** — nonlinear plant, process visualization, actual/reference trends and key metrics.
-2. **Controller Laboratory** — manual operation or three-loop PI/PID tuning for Tank 1 level, Tank 2 level and Tank 2 temperature.
-3. **Four Guided Experiments** — normal operation, sensor failure/virtual sensing, consumer-demand step, and setpoint-step recovery.
-4. **Analytics & Export** — performance metrics, interactive plots and downloadable simulation CSV.
+1. **SCADA Digital Twin (`app.py`)** — Live-reactive industrial buffer & blending skid HMI with a 60 fps animated P&ID, active control block diagram, Light/Dark theme toggle, annunciator strip, and scenario presets.
+2. **Case Study & Theory (`1_System_Overview.py`)** — Step-by-step walkthrough from nonlinear plant equations → dynamic Jacobian linearization → interactive Controllability & Observability Lab (toggle sensors live to see rank/singular-value changes) and s-plane pole map.
+3. **Controller Laboratory (`2_Controller_Laboratory.py`)** — Live-reactive tuning and side-by-side benchmarking of Classical 3-loop PID vs. Modern MIMO State-Feedback (`LQR`, `LQI`, `Pole Placement`) and Manual mode.
+4. **Guided Industrial Experiments (`3_Experiments.py`)** — Normal operation, sensor failure & Luenberger virtual sensing (with observability check), consumer-demand surge, and setpoint-step recovery.
+5. **Analytics & Export (`4_Analytics.py`)** — Performance KPIs (ISE, settling time, energy, saturation), observer residual traces, and downloadable simulation CSV.
 
 ## Model source and equations
 
